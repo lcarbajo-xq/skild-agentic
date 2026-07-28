@@ -1,3 +1,6 @@
 # Better Auth configuration
-BETTER_AUTH_URL=# Add your base url for the project: i.e. http://localhost:3000
-BETTER_AUTH_SECRET= # Generate a secret key: `npx -y @better-auth/cli secret`
+
+# Add your base url for the project: i.e.http://localhost:3000
+BETTER_AUTH_URL=http://localhost:3000 
+# Add your secret key for the project. You can generate a secret key by running the following command in your terminal: `npx -y @better-auth/cli secret`
+BETTER_AUTH_SECRET=

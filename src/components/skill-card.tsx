@@ -22,14 +22,14 @@ export const SkillCard = ({
 }: SkillRecord) => {
 	const [copied, setCopied] = useState(false);
 
-	const handleCopy =async () => {
-        try {
-		await navigator.clipboard.writeText(installCommand);
-		setCopied(true);
-		setTimeout(() => setCopied(false), 2000);
-        } catch () {
-            setCopied(false);
-        }
+	const handleCopy = async () => {
+		try {
+			await navigator.clipboard.writeText(installCommand);
+			setCopied(true);
+			setTimeout(() => setCopied(false), 2000);
+		} catch {
+			setCopied(false);
+		}
 	};
 	return (
 		<article className="skill-card">
@@ -57,7 +57,11 @@ export const SkillCard = ({
 						<img src="/logo512.png" alt="author avatar" className="avatar" />
 						<div className="author-copy">
 							<p>Louie</p>
-							<p>{createdAt ? new Date(createdAt as string).toLocaleDateString() : 'Unknown date'}</p>
+							<p>
+								{createdAt
+									? new Date(createdAt as string).toLocaleDateString()
+									: "Unknown date"}
+							</p>
 						</div>
 					</div>
 					<p className="category">{category}</p>
